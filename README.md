@@ -4,11 +4,17 @@
 
 <h3><strong>Shallow-to-deep velocity model building via diffusion models</strong></h2>
 
+<h4>Anonymous authors</h4>
+
+<p><em>Author names and affiliations are withheld for double-blind review.</em></p>
+
+<!--
 <h4>Shijun Cheng, Randy Harsuko, Tariq Alkhalifah</h3>
 
 <h4><em>DeepWave Consortium, King Abdullah University of Science and Technology (KAUST)</em></h4>
 
 <p><em>Corresponding author: Shijun Cheng (<a href="mailto:sjcheng.academic@gmail.com">sjcheng.academic@gmail.com</a>)</em></p>
+-->
 
 </div>
 
