@@ -169,6 +169,9 @@ The well-guided, dip-consistent interpolation benchmark (WDIB) is performed with
 
 This implementation is motivated by the paper [Improved Denoising Diffusion Probabilistic Models](https://arxiv.org/pdf/2102.09672) and the code is adapted from their [repository](https://github.com/openai/improved-diffusion). We are grateful for their open-source contribution.
 
+<!--
 ## Cite us 
 Cheng et al. (2026) Shallow-to-deep velocity model building via diffusion models.
+-->
+
 
